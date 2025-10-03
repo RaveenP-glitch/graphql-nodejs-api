@@ -1,0 +1,31 @@
+{
+  "name": "graphql-nodejs-api",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.0.0 <21"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaveenP-glitch/graphql-nodejs-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RaveenP-glitch/graphql-nodejs-api/issues"
+  },
+  "homepage": "https://github.com/RaveenP-glitch/graphql-nodejs-api#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "graphql": "^16.11.0",
+    "graphql-http": "^1.22.4",
+    "ruru": "^2.0.0-beta.30"
+  }
+}

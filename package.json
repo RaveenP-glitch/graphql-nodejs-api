@@ -2,6 +2,7 @@
   "name": "graphql-nodejs-api",
   "version": "1.0.0",
   "main": "src/index.js",
+  "type": "module",
   "engines": {
     "node": ">=20.0.0 <21"
   },
@@ -26,6 +27,7 @@
     "express": "^5.1.0",
     "graphql": "^16.11.0",
     "graphql-http": "^1.22.4",
+    "graphql-yoga": "^5.16.0",
     "ruru": "^2.0.0-beta.30"
   }
 }
